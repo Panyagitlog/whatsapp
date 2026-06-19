@@ -1,0 +1,28 @@
+2026/06/18-23:04:46.816 23b4 Reusing MANIFEST C:\Users\Pranav\Pranav\whatsapp\whatsapp_session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/06/18-23:04:46.817 23b4 Recovering log #109
+2026/06/18-23:04:46.836 23b4 Reusing old log C:\Users\Pranav\Pranav\whatsapp\whatsapp_session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/000109.log 
+2026/06/18-23:05:06.004 5bd0 Level-0 table #118: started
+2026/06/18-23:05:06.045 5bd0 Level-0 table #118: 1146121 bytes OK
+2026/06/18-23:05:06.047 5bd0 Delete type=0 #109
+2026/06/18-23:05:06.801 23b4 Compacting 1@1 + 5@2 files
+2026/06/18-23:05:06.952 23b4 Generated table #119@1: 51677 keys, 2224620 bytes
+2026/06/18-23:05:07.035 23b4 Generated table #120@1: 27946 keys, 2182672 bytes
+2026/06/18-23:05:07.064 23b4 Generated table #121@1: 1368 keys, 2138822 bytes
+2026/06/18-23:05:07.189 23b4 Generated table #122@1: 27190 keys, 2220220 bytes
+2026/06/18-23:05:07.275 23b4 Generated table #123@1: 46468 keys, 1413846 bytes
+2026/06/18-23:05:07.275 23b4 Compacted 1@1 + 5@2 files => 10180180 bytes
+2026/06/18-23:05:07.276 23b4 compacted to: files[ 0 0 5 0 0 0 0 ]
+2026/06/18-23:05:07.277 23b4 Delete type=2 #111
+2026/06/18-23:05:07.277 23b4 Delete type=2 #112
+2026/06/18-23:05:07.278 23b4 Delete type=2 #113
+2026/06/18-23:05:07.278 23b4 Delete type=2 #114
+2026/06/18-23:05:07.278 23b4 Delete type=2 #115
+2026/06/18-23:05:07.278 23b4 Delete type=2 #118
+2026/06/18-23:05:31.935 5bd0 Level-0 table #125: started
+2026/06/18-23:05:31.979 5bd0 Level-0 table #125: 1104396 bytes OK
+2026/06/18-23:05:31.981 5bd0 Delete type=0 #117
+2026/06/18-23:05:32.979 5bd0 Compacting 1@1 + 5@2 files
+2026/06/18-23:05:33.064 5bd0 Generated table #126@1: 51201 keys, 2228872 bytes
+2026/06/18-23:05:33.133 5bd0 Generated table #127@1: 28411 keys, 2183896 bytes
+2026/06/18-23:05:33.190 5bd0 Generated table #128@1: 1378 keys, 2139182 bytes
+2026/06/18-23:05:33.190 5bd0 compacted to: files[ 0 1 5 0 0 0 0 ]
